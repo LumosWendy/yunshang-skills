@@ -39,4 +39,4 @@
 | --- | --- | --- |
 | [![两项采购顾虑](example-private-01.png)](example-private-01.png) | [![企微官方接入](example-private-02.png)](example-private-02.png) | [![知识库搭建方案](example-private-03.png)](example-private-03.png) |
 
-公开包附无字矢量底图和角色母图。历史原稿、项目查重索引、内部链接和客户资料保存在本地。
+
